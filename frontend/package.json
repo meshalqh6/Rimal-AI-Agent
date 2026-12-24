@@ -1,0 +1,8 @@
+{
+  "name": "rimal-ap-intelligence",
+  "private": true,
+  "type": "module",
+  "scripts": {"dev": "vite", "build": "vite build"},
+  "dependencies": {"lucide-react": "0.577.0", "react": "19.2.4", "react-dom": "19.2.4"},
+  "devDependencies": {"tailwindcss": "4.2.2", "@tailwindcss/vite": "4.2.2", "vite": "7.3.1"}
+}
